@@ -1,8 +1,10 @@
-# Product UI Design
+# Wrview
 
 跨领域、中文优先的产品 UI 设计 Agent Skill。先理解任务与事实，再选择并兑现视觉方向，最后验证交互、数据图、响应式与可访问性。
 
-**版本：1.0.0 · 许可：MIT · 无脚本、无运行依赖、无需 API Key。**
+**Skill 名：`wrview` · 显示名：Wrview · 版本：1.0.1**
+
+**许可：MIT · 无脚本、无运行依赖、无需 API Key。**
 
 ## 能做什么
 
@@ -18,35 +20,35 @@
 
 ### Claude Code：项目内安装
 
-下载本仓库，将 `skills/product-ui-design` 整个文件夹复制到目标项目的 `.claude/skills/` 中，结果应为：
+下载本仓库，将 `skills/wrview` 整个文件夹复制到目标项目的 `.claude/skills/` 中，结果应为：
 
 ```text
 你的项目/
 └── .claude/
     └── skills/
-        └── product-ui-design/
+        └── wrview/
             ├── SKILL.md
             └── LICENSE
 ```
 
-也可以放到个人目录 `~/.claude/skills/product-ui-design/`（Windows 中 `~` 表示你的用户目录）。重新进入会话后可显式调用：
+也可以放到个人目录 `~/.claude/skills/wrview/`（Windows 中 `~` 表示你的用户目录）。重新进入会话后可显式调用：
 
 ```text
-/product-ui-design 为我们的产品设计一个响应式官网。先读取项目约束，不使用 emoji 图标。
+/wrview 为我们的产品设计一个响应式官网。先读取项目约束，不使用 emoji 图标。
 ```
 
 安装路径与调用方式依据 [Claude Code 官方 Skills 文档](https://code.claude.com/docs/en/skills)。此发布进行了文件结构检查，未逐一在所有客户端实测自动发现。
 
 ### 其他支持 Agent Skills 的工具
 
-复制 `skills/product-ui-design` 到该工具规定的 Skills 目录。标准入口为 [SKILL.md](skills/product-ui-design/SKILL.md)，具体目录和调用方式以对应工具文档为准，不保证所有客户端通用自动安装。
+复制 `skills/wrview` 到该工具规定的 Skills 目录。标准入口为 [SKILL.md](skills/wrview/SKILL.md)，具体目录和调用方式以对应工具文档为准，不保证所有客户端通用自动安装。
 
 ### 普通聊天窗口
 
-上传 [SKILL.md](skills/product-ui-design/SKILL.md)，并明确要求：
+上传 [SKILL.md](skills/wrview/SKILL.md)，并明确要求：
 
 ```text
-完整阅读并按附件 product-ui-design 的流程处理下面任务。
+完整阅读并按附件 Wrview Skill 的流程处理下面任务。
 先判断页面类型、现有设计系统和事实/数据缺口，再决定视觉方向。
 交付时区分实际验证与未验证事项。
 任务：……
@@ -70,8 +72,8 @@
 ## 仓库结构
 
 ```text
-skills/product-ui-design/SKILL.md  # 可安装入口
-skills/product-ui-design/LICENSE # 单独分发时保留许可
+skills/wrview/SKILL.md  # 可安装入口
+skills/wrview/LICENSE # 单独分发时保留许可
 README.md                        # 安装与使用
 LICENSE                          # MIT
 CHANGELOG.md                     # 版本记录

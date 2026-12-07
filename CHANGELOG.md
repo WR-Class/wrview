@@ -1,8 +1,14 @@
 # 更新记录
 
+## 1.0.1
+
+- 将可见显示名统一为 Wrview，Agent Skills 技术名与目录统一为 `wrview`。
+- 更正 Claude Code 安装目录与 `/wrview` 调用示例。
+- 已将公开 GitHub 仓库重命名为 `WR-Class/wrview`。
+
 ## 1.0.0
 
-- 首个独立公开版本，使用标准 `skills/product-ui-design/SKILL.md` 入口。
+- 首个独立公开版本，使用标准 `skills/wrview/SKILL.md` 入口。
 - 提供三方向探索、Art Direction Card、方向落地检查和视觉 Preflight。
 - 包含跨领域事实/数据/权限契约、图表几何、语义状态与容器验证。
 - 保留响应式、交互状态、无障碍和验证证据边界。
