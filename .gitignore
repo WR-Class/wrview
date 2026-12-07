@@ -1,0 +1,10 @@
+# Only explicit release files are committed.
+.env
+.env.*
+*.log
+scratch/
+out/
+backups/
+node_modules/
+.DS_Store
+Thumbs.db
